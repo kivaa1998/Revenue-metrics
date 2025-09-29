@@ -13,7 +13,9 @@ This project analyzes subscription and user financial metrics, calculates key pe
 - New Paid Users / New MRR  
 - Churned Users / Churned Revenue  
 - Expansion MRR  
-- Contraction MRR  
+- Contraction MRR
+- [SQL Metrics](https://github.com/kivaa1998/Revenue-metrics/blob/main/SQL%20metrics.sql)
+
 
 **Tableau Metrics:**  
 - Revenue Churn Rate  
