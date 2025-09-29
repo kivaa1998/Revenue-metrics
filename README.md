@@ -14,7 +14,8 @@ This project analyzes subscription and user financial metrics, calculates key pe
 - Churned Users / Churned Revenue  
 - Expansion MRR  
 - Contraction MRR
-- [SQL Metrics](https://github.com/kivaa1998/Revenue-metrics/blob/main/SQL%20metrics.sql)
+  
+  [SQL Metrics](https://github.com/kivaa1998/Revenue-metrics/blob/main/SQL%20metrics.sql)
 
 
 **Tableau Metrics:**  
@@ -26,12 +27,13 @@ This project analyzes subscription and user financial metrics, calculates key pe
 - LTV (Lifetime Value)  
 
 ## Visualizations
-1. **Monthly Recurring Revenue and Paid Users**  
-2. **LT & LTV**  
-3. **MRR Change** — New / Expansion / Contraction / Churn  
-4. **Churn Analysis**  
-5. **New & Churned Users**  
-6. **Dashboard** — integrates all charts for comprehensive analysis  
+1. **Monthly Recurring Revenue and Paid Users**
+2. **Paid Users & MRR**
+3. **MRR Change** — New / Expansion / Contraction / Churn 
+4. **LT & LTV**   
+5. **Churn Analysis**  
+6. **New & Churned Users**  
+7. **Dashboard** — integrates all charts for comprehensive analysis  
 
 ## Usage Instructions
 1. Execute SQL queries to prepare the data  
